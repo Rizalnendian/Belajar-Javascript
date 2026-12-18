@@ -44,5 +44,5 @@ console.log(gorengan);
 
 console.log("=== Variabel const ===");
 // const atau constanta
-const TL = "25 Mei 2000";
+const TL = "25 Mei 2000"; //tidak bisa di rubah di bawah ini
 console.log(TL);
